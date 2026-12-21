@@ -4,7 +4,7 @@ Tags: vimeo, video, video gallery, playlist, gutenberg
 Requires at least: 5.2
 Tested up to: 7.1.3
 Requires PHP: 7.4
-Stable tag: 2.3.7.3
+Stable tag: 2.3.7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -96,6 +96,10 @@ Check the [Knowledge Base](https://docs.vimeotheque.com/?utm_source=wordpressorg
 12. Vimeotheque create status report
 
 == Changelog ==
+
+= 2.3.7.4 =
+- Fixed the "Go PRO!" button on the Vimeotheque PRO admin page leading to a missing page; it now opens the Vimeotheque PRO pricing page.
+- Updated plugin version to 2.3.7.4.
 
 = 2.3.7.3 =
 - Fixed video players keeping a taller, non-16:9 height when their container width changed after page load (theme layout shifts, late loading styles, sidebars); players now resize automatically using ResizeObserver.

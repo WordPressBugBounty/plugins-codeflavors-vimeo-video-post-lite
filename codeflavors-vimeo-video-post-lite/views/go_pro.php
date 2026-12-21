@@ -90,13 +90,13 @@ use Vimeotheque\Admin\Helper_Admin;
 				</p>
 				<p class="gopro-btn-holder extra-space">
 					<a class="button try-pro-btn" href="https://vvp-demo.codeflavors.com/" target="_blank"><?php _e( 'Try PRO version', 'codeflavors-vimeo-video-post-lite' ); ?></a>
-					<a class="button gopro-btn" href="<?php echo Helper_Admin::publisher_link( 'pricing' ); ?>" target="_blank"><?php _e( 'Go PRO!', 'codeflavors-vimeo-video-post-lite' ); ?></a>
+					<a class="button gopro-btn" href="<?php echo esc_url( Helper_Admin::pricing_link() ); ?>" target="_blank"><?php _e( 'Go PRO!', 'codeflavors-vimeo-video-post-lite' ); ?></a>
 				</p>
 			</div>
 		</div>
 	</div>
 	<hr />
 	<div class="return-to-dashboard">
-		<a href="<?php echo Helper_Admin::publisher_link( '' ); ?>">Vimeotheque PRO</a>
+		<a href="<?php echo esc_url( Helper_Admin::site_link( '', 'gopro_footer' ) ); ?>" target="_blank">Vimeotheque PRO</a>
 	</div>
 </div>

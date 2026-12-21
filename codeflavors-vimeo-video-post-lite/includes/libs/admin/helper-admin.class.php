@@ -288,6 +288,39 @@ class Helper_Admin {
 	}
 
 	/**
+	 * Link to the main website (vimeotheque.com).
+	 *
+	 * @param string      $path
+	 * @param string      $medium
+	 * @param null|string $campaign
+	 *
+	 * @return string
+	 */
+	public static function site_link( $path = '', $medium = 'gopro', $campaign = null ){
+		$base = 'https://vimeotheque.com/';
+		$vars = [
+			'utm_source' => 'plugin_lite',
+			'utm_medium' => $medium,
+			'utm_campaign' => null === $campaign ? 'vimeotheque-lite' : $campaign
+		];
+		$q = http_build_query( $vars );
+		return $base . ( !empty( $path ) ? trailingslashit( $path ) : '' ) . '?' . $q;
+	}
+
+	/**
+	 * Link to the Vimeotheque PRO pricing page.
+	 *
+	 * @param string $medium
+	 *
+	 * @return string
+	 */
+	public static function pricing_link( $medium = 'gopro' ){
+		return self::site_link( 'vimeo-wordpress-plugin-pricing', $medium );
+	}
+
+	/**
+	 * Link to the documentation website.
+	 *
 	 * @param string      $path
 	 * @param string      $medium
 	 * @param null|string $campaign
